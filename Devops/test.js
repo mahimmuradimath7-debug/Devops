@@ -1,1 +1,1 @@
-console.log("Test file for DevOps"
+console.log("Test file for DevOps");
